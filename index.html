@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#3b3456" />
+    <title>Imaginate</title>
+    <meta name="description" content="A painting adventure for kids: the owl took the colours, paint them back. Draw a crane, ramps and bridges, and play it on the TV in a 3D bedroom." />
+    <!-- installable: on an iPad, Share > Add to Home Screen opens it full screen like an app -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Imaginate" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Press+Start+2P&display=swap"
+    />
+    <script type="module" crossorigin src="./assets/main-D2ANuLY_.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/styles-Dl5UFLbR.js">
+    <link rel="stylesheet" crossorigin href="./assets/styles-ChiXz50-.css">
+  </head>
+  <body>
+    <!-- Loading screen, shown before any JS arrives. App drives the bar (--p) and fades it out once
+         the room has loaded and rendered (src/boot.js). -->
+    <div id="boot" role="status" aria-label="Loading Little Big Questions">
+      <style>#boot{z-index:20;color:#fff6e6;background:radial-gradient(circle at 50% 42%,#4d4470 0%,#3b3456 55%,#2b2542 100%);flex-direction:column;justify-content:center;align-items:center;gap:22px;font-family:Fredoka,Nunito,system-ui,sans-serif;transition:opacity .6s;display:flex;position:fixed;inset:0}#boot.done{opacity:0;pointer-events:none}#boot .boot-mark{width:104px;height:182px;overflow:visible}#boot .boot-q{transform-origin:106px 150px;animation:1.6s ease-in-out infinite boot-wobble}#boot .boot-globe{animation:.8s cubic-bezier(.5,0,.5,1) infinite alternate boot-bounce}#boot .boot-shadow{transform-origin:100px 254px;animation:.8s cubic-bezier(.5,0,.5,1) infinite alternate boot-shadow}#boot .boot-title{letter-spacing:.01em;margin:0;font-size:26px;font-weight:600}#boot .boot-title b{color:#ffc93c;font-weight:700}#boot .boot-bar{background:#fff6e626;border-radius:999px;width:min(220px,60vw);height:8px;overflow:hidden}#boot .boot-bar i{border-radius:inherit;transform-origin:0;height:100%;transform:scaleX(var(--p,.04));background:#ff6b5a;transition:transform .4s;display:block}#boot .boot-line{opacity:.75;min-height:1.4em;margin:-8px 0 0;font-family:Nunito,system-ui,sans-serif;font-size:15px}@keyframes boot-wobble{0%,to{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}@keyframes boot-bounce{0%{transform:translate(100px,200px)}to{transform:translate(100px,218px)}}@keyframes boot-shadow{0%{opacity:.15;transform:scale(.6)}to{opacity:.35;transform:scale(1)}}@media (prefers-reduced-motion:reduce){#boot *{animation:none!important}}</style>
+      <!-- the logo mark (src/labs/brand.jsx): the question mark sways, its Earth dot bounces -->
+      <svg class="boot-mark" viewBox="30 0 150 262" aria-hidden="true">
+        <defs>
+          <clipPath id="boot-clip"><circle r="50" /></clipPath>
+          <radialGradient id="boot-shade" cx="35%" cy="30%" r="75%">
+            <stop offset="0" stop-color="#fff" stop-opacity="0.45" />
+            <stop offset="0.55" stop-color="#fff" stop-opacity="0" />
+            <stop offset="1" stop-color="#0b1b4a" stop-opacity="0.35" />
+          </radialGradient>
+        </defs>
+        <ellipse class="boot-shadow" cx="100" cy="254" rx="30" ry="6" fill="#000" />
+        <path class="boot-q" d="M52 70C52 34 80 16 108 16C142 16 160 40 160 66C160 92 140 104 122 114C106 123 100 134 100 152" fill="none" stroke="#ff6b5a" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+        <g class="boot-globe">
+          <g transform="scale(0.6)">
+            <circle r="50" fill="#3fa7f5" />
+            <g clip-path="url(#boot-clip)" fill="#7ed957">
+              <path d="M-40 -25q10-15 25-8q12 6 6 18q-8 10-2 22q4 12-10 10q-14-4-16-18q-2-10-3-24z" />
+              <path d="M5 -38q18-8 30 2q8 8-2 14q-12 4-20-2q-10-4-8-14z" />
+              <path d="M14 4q14-6 24 4q6 12-4 24q-10 8-18-2q-8-12-2-26z" />
+              <path d="M-30 30q12-2 16 6q-4 8-14 6q-6-4-2-12z" />
+            </g>
+            <circle r="50" fill="url(#boot-shade)" />
+            <ellipse cx="-14" cy="-4" rx="5" ry="7" fill="#1d2350" />
+            <ellipse cx="14" cy="-4" rx="5" ry="7" fill="#1d2350" />
+            <path d="M-10 12q10 10 20 0" fill="none" stroke="#1d2350" stroke-width="4" stroke-linecap="round" />
+          </g>
+        </g>
+      </svg>
+      <p class="boot-title">Little <b>Big</b> Questions</p>
+      <div class="boot-bar"><i></i></div>
+      <p class="boot-line">Tidying up the bedroom…</p>
+      <script>
+        ;(() => {
+          const lines = ['Tidying up the bedroom…', 'Warming up the TV…', 'Waking up Olive…', 'Checking the news…']
+          const el = document.querySelector('#boot .boot-line')
+          let i = 0
+          const timer = setInterval(() => {
+            if (!el.isConnected) return clearInterval(timer)
+            el.textContent = lines[++i % lines.length]
+          }, 1800)
+        })()
+      </script>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>
